@@ -29,17 +29,8 @@
 3. [Key Features & Specifications](#-key-features--specifications)
 6. [Schematic Design](#-schematic-design)
 7. [PCB Layout](#-pcb-layout)
-8. [Bill of Materials](#-bill-of-materials-bom)
-9. [Manufacturing](#-manufacturing)
-10. [Assembly & Bring-Up](#-assembly--bring-up)
-11. [Testing & Results](#-testing--results)
-12. [Challenges & Lessons Learned](#-challenges--lessons-learned)
-13. [Skills Demonstrated](#-skills-demonstrated)
-14. [Repository Structure](#-repository-structure)
-15. [How to Reproduce](#-how-to-reproduce)
-16. [Future Improvements](#-future-improvements)
-17. [Contact](#-contact)
-
+8. [3D Model](#-3d--model)
+9. [Challenges & Lessons Learned](#-challenges--lessons-learned)
 
 
 ## 📌 Overview
@@ -84,7 +75,7 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 | **Protection** | ESD, Fuse, Power Mux, GPIO Buffer |
 
 
-## 📐 Schematic Design
+## 📄 Schematic Design
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/52baae79-498b-47c7-9441-d1b5779be8f2"width="80%"/>
@@ -117,8 +108,21 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 **🎨 Every power net has its own color in the PCB layout to keep signal integrity, grouping and review easy.**
 
 
+## 3D-Model
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/b7183005-c886-471c-a698-7886fa13dfc4" width="49%" alt="3D model view 1"/>
+  <img src="https://github.com/user-attachments/assets/66755446-9e54-4886-b8b6-7a5ab6607f5c" width="49%" alt="3D model view 2"/>
+  <br/>
+  <img src="https://github.com/user-attachments/assets/81adae13-f14e-4146-b2e1-9e64a06cd0db" width="49%" alt="3D model view 3"/>
+  <img src="https://github.com/user-attachments/assets/f41023d9-b594-41f5-a9b5-362a582de95b" width="49%" alt="3D model view 4"/>
+</p>
 
 
+## 🧠 Challenges & Lessons Learned
+ 
+| Challenge | What I learned |
+|-----------|----------------|
+| one of the SPI used was noisy and unstable | Should calculate the critical length for the traces that carry sensitive signal with high frequency as the traces for this noisy SPI were too long   |
 
 
 
