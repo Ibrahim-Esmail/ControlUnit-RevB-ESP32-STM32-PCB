@@ -82,7 +82,7 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 </p>
 <p align="center"><b>Figure 3: Schematic Block Digram </b></p>
 
-## 🛠️ PCB Layout & Design Decisions
+## 🛠️ PCB Layout 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cf549d05-83e4-41bd-b07c-c41765ef7463" width="60%"/>
