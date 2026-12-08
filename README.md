@@ -85,23 +85,23 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 ## 🛠️ PCB Layout & Design Decisions
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/cf549d05-83e4-41bd-b07c-c41765ef7463" width="80%"/>
+  <img src="https://github.com/user-attachments/assets/cf549d05-83e4-41bd-b07c-c41765ef7463" width="60%"/>
 </p>
 <p align="center"><b>Figure 4: Top Layer  </b></p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/100ea5da-7969-439f-994b-8adc640d60f4"width="80%"/>
+  <img src="https://github.com/user-attachments/assets/100ea5da-7969-439f-994b-8adc640d60f4"width="60%"/>
 </p>
 <p align="center"><b>Figure 5: Layer 2 ( GND Plane )  </b></p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7e553ca5-178e-44f1-bfdb-2ee23dd32493"width="80%"/>
+  <img src="https://github.com/user-attachments/assets/7e553ca5-178e-44f1-bfdb-2ee23dd32493"width="60%"/>
 </p>
 <p align="center"><b>Figure 6: Layer 3 ( Power Polygons )  </b></p>
 
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7723daad-2340-46e3-b4b8-96a0a6559f38"width="80%"/>
+  <img src="https://github.com/user-attachments/assets/7723daad-2340-46e3-b4b8-96a0a6559f38"width="60%"/>
 </p>
 <p align="center"><b>Figure 7: Bottom Layer </b></p>
 
