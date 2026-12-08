@@ -109,13 +109,19 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 
 
 ## 3D-Model
-<p align="center">
-  <img src="https://github.com/user-attachments/assets/b7183005-c886-471c-a698-7886fa13dfc4" width="49%" alt="3D model view 1"/>
-  <img src="https://github.com/user-attachments/assets/66755446-9e54-4886-b8b6-7a5ab6607f5c" width="49%" alt="3D model view 2"/>
-  <br/>
-  <img src="https://github.com/user-attachments/assets/81adae13-f14e-4146-b2e1-9e64a06cd0db" width="49%" alt="3D model view 3"/>
-  <img src="https://github.com/user-attachments/assets/f41023d9-b594-41f5-a9b5-362a582de95b" width="49%" alt="3D model view 4"/>
-</p>
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/b7183005-c886-471c-a698-7886fa13dfc4" width="420" alt="3D model view 1"/></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/66755446-9e54-4886-b8b6-7a5ab6607f5c"width="420" alt="3D model view 2"/></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="https://github.com/user-attachments/assets/81adae13-f14e-4146-b2e1-9e64a06cd0db" width="420" alt="3D model view 3"/></td>
+    <td align="center"><img src="https://github.com/user-attachments/assets/f41023d9-b594-41f5-a9b5-362a582de95b" width="420" alt="3D model view 4"/></td>
+  </tr>
+</table>
+</div>
 
 
 ## 🧠 Challenges & Lessons Learned
