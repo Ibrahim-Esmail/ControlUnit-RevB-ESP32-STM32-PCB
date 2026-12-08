@@ -1,4 +1,4 @@
-# ControlUnit-RevB-PCB-ESP32-STM32-
+# Control Unit Rev-B | ESP32 & STM32
 **Developed a 4-layer PCB with dual-MCU architecture, assigning motion control and sensor feedback to the ESP32 and actuator control to the STM32F103, with SPI communication between both microcontrollers.**
 
 <table>
