@@ -22,7 +22,7 @@
 
 
 
-## 📑 Table of Contents
+## Table of Contents
  
 1. [Overview](#-overview)
 2. [My Role & Contribution](#-my-role--contribution)
@@ -33,7 +33,7 @@
 9. [Challenges & Lessons Learned](#-challenges--lessons-learned)
 
 
-## 📌 Overview
+## Overview
 ### Control Unit – Revision B
 The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (ROV), with the ESP32 handling motion control and sensor feedback, while the STM32 manages actuators, including motors and solenoids. **Compared with Rev-A**, whose ESP32-S3-based implementation was limited to 8 simultaneous PWM signals, Rev. B introduces a dual-MCU architecture that expands PWM resources and improves functional isolation and system scalability. It also introduces the lower-cost STM32 as an alternative to the ESP32 for dedicated actuator-control tasks that do not require its higher processing capabilities, and replaces the load switch with a power multiplexer IC.
 
@@ -50,7 +50,7 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 | **Status** | ✅ Designed · ✅ Assembled · ✅ Tested |
 
 
-## 👤 My Role & Contribution
+## My Role & Contribution
 
 - Component Selection 
 - Symbol and Footprint Creation
@@ -62,7 +62,7 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 - Wrote the firmware / simple test code using Arduino IDE for ESP32 & STM32
 
 
-## ✨ Key Features & Specifications
+## Key Features & Specifications
 
  
 | Parameter | Value |
@@ -75,14 +75,14 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 | **Protection** | ESD, Fuse, Power Mux, GPIO Buffer |
 
 
-## 📄 Schematic Design
+## Schematic Design
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/52baae79-498b-47c7-9441-d1b5779be8f2"width="80%"/>
 </p>
 <p align="center"><b>Figure 3: Schematic Block Digram </b></p>
 
-## 🛠️ PCB Layout 
+## PCB Layout 
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/cf549d05-83e4-41bd-b07c-c41765ef7463" width="60%"/>
@@ -124,7 +124,7 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
 </div>
 
 
-## 🧠 Challenges & Lessons Learned
+## Challenges & Lessons Learned
  
 | Challenge | What I learned |
 |-----------|----------------|
