@@ -24,13 +24,13 @@
 
 ## Table of Contents
  
-1. [Overview](#-overview)
-2. [My Role & Contribution](#-my-role--contribution)
-3. [Key Features & Specifications](#-key-features--specifications)
-6. [Schematic Design](#-schematic-design)
-7. [PCB Layout](#-pcb-layout)
-8. [3D Model](#-3d--model)
-9. [Challenges & Lessons Learned](#-challenges--lessons-learned)
+1. [Overview](#overview)
+2. [My Role & Contribution](#my-role--contribution)
+3. [Key Features & Specifications](#key-features--specifications)
+6. [Schematic Design](#schematic-design)
+7. [PCB Layout](#pcb-layout)
+8. [3D Model](#3d--model)
+9. [Challenges & Lessons Learned](#challenges--lessons-learned)
 
 
 ## Overview
