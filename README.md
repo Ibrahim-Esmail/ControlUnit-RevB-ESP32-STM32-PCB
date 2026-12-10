@@ -41,7 +41,7 @@ The Control Unit Rev-B is designed for an underwater Remotely Operated Vehicle (
  
 | Item | Details |
 |------|---------|
-| **Project type** | University Technical Team project |
+| **Project type** | University Robotics Team Project |
 | **Duration** | 2 weeks (May 2026)  |
 | **Board size** | 80 mm × 80 mm |
 | **Layers** | 4 (Signal / GND / Power/ Signal) |
